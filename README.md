@@ -1,28 +1,20 @@
-# :closed_book: Restaurant WebApp
+# Full Plate
 
-### _Restaurant App using react js !!_
+A home cooking website where a thali plate fills up and refills as you scroll. It works on phones and computers.
 
-### Link :link: https://rak-restaurant.netlify.app/
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-## Interface
+## Run it
 
-<img src='img.jpg' />
+Open `index.html` in a browser. There is nothing to install.
 
-## Run Locally
+## Change it
 
-  - Run This command `https://github.com/developer-rak/restaurant_website.git`
-  - You are now in the dev environment and you can play around
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-## ✨ Features
+This is a demo. Orders are not sent anywhere.
 
-  - Break Fast
-  - Evening
-  - Lunch
-  - Dinner
-  - Open Source (Tweak it and use it)
+## Source
 
-## ⚙️ Tech Stack
-  - HTML5
-  - CSS3
-  - React
-  - Netlify
+Based on Restaurant Website. The page, styles and scripts were rewritten; the images come from the original.
